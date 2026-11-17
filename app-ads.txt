@@ -2864,6 +2864,15 @@ xandr.com, 15840, RESELLER
 xandr.com, 15278, RESELLER, f5ab79cb980f11d1
 xandr.com, 14082, RESELLER
 xandr.com, 15507, RESELLER, f5ab79cb980f11d1
+adform.com, 3004, RESELLER
+appnexus.com, 1504, RESELLER, f5ab79cb980f11d1
+inmobi.com, 2b2231a85ff449b89625e3bcf79121be, RESELLER, 83e75a7ae333ca9d
+onetag.com, 7d8634e6eea97cb, RESELLER
+rubiconproject.com, 25458, RESELLER
+sharethrough.com, 4741, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4741, RESELLER, 060d053dcf45cbf3
+stailamedia.com, 7384926, RESELLER
+video.unrulymedia.com, 360589677, RESELLER
 xandr.com, 14344, RESELLER
 xandr.com, 13297, RESELLER, f5ab79cb980f11d1
 xapads.com, 144307, RESELLER
