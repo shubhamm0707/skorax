@@ -6,10 +6,10 @@
   <title>Skorax | Mobile game studio</title>
   <meta name="description" content="Skorax LLC is a mobile game studio that develops and publishes open-world games for Android and iOS, with over 20 million downloads on Google Play.">
   <link rel="canonical" href="https://www.skorax.com/">
-  <meta name="theme-color" content="#000000">
-  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ravi2026131/testwebsite/main/skorax%20favicon-modified.png">
-
-  <!-- How the site looks when the link is shared -->
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preload" href="fonts/barlow-condensed-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Skorax">
   <meta property="og:url" content="https://www.skorax.com/">
@@ -17,13 +17,6 @@
   <meta property="og:description" content="Open-world games for Android and iOS, with over 20 million downloads on Google Play.">
   <meta property="og:image" content="https://raw.githubusercontent.com/ravi2026131/testwebsite/main/logo.png">
   <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Saira:ital,wdth,wght@1,100..125,600..900&display=swap">
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Company details for Google search -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,108 +40,101 @@
     ]
   }
   </script>
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#games">Skip to games</a>
 
   <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="./" aria-label="Skorax home">
-        <img src="https://raw.githubusercontent.com/ravi2026131/testwebsite/main/logo.png" alt="Skorax" width="151" height="34">
+    <div class="wrap header-layout">
+      <a class="brand" href="index.html" aria-label="Skorax home">
+        <img src="images/logo.png" alt="Skorax" width="151" height="34">
       </a>
       <nav class="nav" aria-label="Main">
         <a href="#games">Games</a>
-        <a href="#partners">Partners</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
+      <a class="header-store" href="https://play.google.com/store/apps/dev?id=4613852029246071805" target="_blank" rel="noopener">
+        <span class="play-symbol" aria-hidden="true"></span>
+        Google Play
+      </a>
     </div>
   </header>
 
   <main>
-
-    <section class="intro wrap" aria-labelledby="intro-title">
-      <h1 id="intro-title" class="visually-hidden">Skorax LLC, mobile game studio</h1>
-      <p class="intro-text">Skorax is a mobile game studio. We develop and publish <span class="nowrap">open-world</span> games for Android and iOS, with over 20 million downloads on Google Play.</p>
-      <a class="badge" href="https://play.google.com/store/apps/dev?id=4613852029246071805" target="_blank" rel="noopener">
-        <img src="images/google-play-badge.png" alt="Skorax games on Google Play" width="180" height="53">
-      </a>
-    </section>
-
-    <!-- GAMES
-         To add a game: copy one <li class="game"> ... </li> block and change the
-         icon link, name and Google Play link. The icon link comes from the game's
-         Google Play page (right-click the icon > Copy image address). -->
-    <section class="section wrap" id="games" aria-labelledby="games-title">
-      <h2 id="games-title">Games</h2>
-      <ul class="games">
-
-        <li class="game">
-          <img class="game-icon" src="https://play-lh.googleusercontent.com/p9mgDDQEed-cnxxcW-MCpqF_bTNZjEcZkpFxMZ0-umKnV2jDKC-qtXeG9hIlGeTElmb_w5dpmuequBksCymrZPw=w240-h480" alt="" width="120" height="120" loading="lazy">
-          <div class="game-body">
-            <h3>Sheru Bhai Life Simulator Game</h3>
-            <p class="downloads">10M+ downloads</p>
-            <a class="badge" href="https://play.google.com/store/apps/details?id=com.Skorax.SheruBhaiGame" target="_blank" rel="noopener">
-              <img src="images/google-play-badge.png" alt="Get Sheru Bhai Life Simulator Game on Google Play" width="150" height="45" loading="lazy">
-            </a>
-          </div>
-        </li>
-
-        <li class="game">
-          <img class="game-icon" src="https://play-lh.googleusercontent.com/m7ucnL3kWDgYJhb29pJCSmxyaODR_ocvYuuqfnz6ybXQzb4rk6zw34H3WWLYkEATFSsyUW9P9Jz8QxG5-L4m=w240-h480" alt="" width="120" height="120" loading="lazy">
-          <div class="game-body">
-            <h3>Indian GT5 Bikes 3D</h3>
-            <p class="downloads">10M+ downloads</p>
-            <a class="badge" href="https://play.google.com/store/apps/details?id=com.Skorax.IndianBikeCarGT5" target="_blank" rel="noopener">
-              <img src="images/google-play-badge.png" alt="Get Indian GT5 Bikes 3D on Google Play" width="150" height="45" loading="lazy">
-            </a>
-          </div>
-        </li>
-
-      </ul>
-    </section>
-
-    <!-- PARTNERS: logo files are in the images folder -->
-    <section class="section wrap" id="partners" aria-labelledby="partners-title">
-      <h2 id="partners-title">Partners</h2>
-      <ul class="partners">
-        <li><img src="images/google-admob.png" alt="Google AdMob" width="159" height="30" loading="lazy"></li>
-        <li><img src="images/google-ads.png" alt="Google Ads" width="141" height="26" loading="lazy"></li>
-        <li><img src="images/meta.png" alt="Meta" width="129" height="26" loading="lazy"></li>
-        <li><img src="images/gadsme.png" alt="Gadsme" width="139" height="28" loading="lazy"></li>
-      </ul>
-    </section>
-
-    <section class="section wrap info" aria-label="About and contact">
-      <div id="about">
-        <h2>About</h2>
-        <p>Skorax LLC is a mobile game studio that designs, develops and publishes mobile games. Our open-world games for Android and iOS are supported by in-game advertising and updated regularly for our players.</p>
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="wrap hero-layout">
+        <p class="hero-label">Mobile game studio</p>
+        <h1 id="intro-title"><span>Open-world</span> <span>games</span></h1>
+        <p class="intro-text">Skorax develops and publishes <span class="nowrap">open-world</span> games for Android and iOS.</p>
+        <a class="button button-primary" href="#games">Explore games</a>
+        <p class="hero-stat"><strong>20M+</strong> <span>Downloads on Google Play</span></p>
       </div>
-      <div id="contact">
-        <h2>Contact</h2>
-        <a class="email" href="mailto:support@skorax.com">support@skorax.com</a>
-        <address>
-          Skorax LLC<br>
-          30 N Gould St #47113<br>
-          Sheridan, WY 82801<br>
-          United States
-        </address>
-        <ul class="links">
-          <li><a href="https://play.google.com/store/apps/dev?id=4613852029246071805" target="_blank" rel="noopener">Google Play</a></li>
-          <li><a href="https://www.youtube.com/@skorax" target="_blank" rel="noopener">YouTube</a></li>
+    </section>
+
+    <section class="catalog" id="games" tabindex="-1" aria-labelledby="games-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="games-title">Games</h2>
+        </div>
+        <ul class="games">
+          <li class="game">
+            <img class="game-icon" src="images/sheru-bhai.webp" alt="" width="240" height="240">
+            <div class="game-body">
+              <h3>Sheru Bhai Life Simulator Game</h3>
+              <p class="downloads">10M+ downloads</p>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=com.Skorax.SheruBhaiGame" target="_blank" rel="noopener">
+                <img src="images/google-play-badge.png" alt="Get Sheru Bhai Life Simulator Game on Google Play" width="126" height="37">
+              </a>
+            </div>
+          </li>
+          <li class="game">
+            <img class="game-icon" src="images/indian-gt5.webp" alt="" width="240" height="240">
+            <div class="game-body">
+              <h3>Indian GT5 Bikes 3D</h3>
+              <p class="downloads">10M+ downloads</p>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=com.Skorax.IndianBikeCarGT5" target="_blank" rel="noopener">
+                <img src="images/google-play-badge.png" alt="Get Indian GT5 Bikes 3D on Google Play" width="126" height="37">
+              </a>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
 
+    <div class="info-section">
+      <div class="wrap info-layout">
+        <section id="about" aria-labelledby="about-title">
+          <h2 id="about-title">About</h2>
+          <p>Skorax LLC is a mobile game studio that designs, develops and publishes mobile games. Our open-world games for Android and iOS are supported by in-game advertising and updated regularly for our players.</p>
+        </section>
+        <section id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <a class="email" href="mailto:support@skorax.com">support@skorax.com</a>
+          <address>
+            Skorax LLC<br>
+            30 N Gould St #47113<br>
+            Sheridan, WY 82801<br>
+            United States
+          </address>
+          <ul class="social-links">
+            <li><a href="https://play.google.com/store/apps/dev?id=4613852029246071805" target="_blank" rel="noopener">Google Play</a></li>
+            <li><a href="https://www.youtube.com/@skorax" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>&copy; <span id="year">2026</span> Skorax LLC</p>
-      <a href="privacy.html">Privacy policy</a>
+    <div class="wrap footer-layout">
+      <a class="brand footer-brand" href="index.html" aria-label="Skorax home">
+        <img src="images/logo.png" alt="Skorax" width="107" height="24" loading="lazy">
+      </a>
+      <p>&copy; <span data-year>2026</span> Skorax LLC</p>
+      <a class="footer-link" href="privacy.html">Privacy policy</a>
     </div>
   </footer>
-
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
