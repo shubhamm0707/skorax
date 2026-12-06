@@ -2896,6 +2896,12 @@ nativo.com, 6224, RESELLER, 59521ca7cc5e9fee
 onetag.com, 67c71bd96716ca3, RESELLER
 opera.com, pub7109906608640, RESELLER, 55a0c5fd61378de3
 pubmatic.com, 168439, RESELLER, 5d62403b186f2ace
+antipodesdigital.com, ad0038, RESELLER
+axis-marketplace.com, 448, RESELLER
+bluexad.ai, 2127313477130260480, RESELLER
+openx.com, 562688693, RESELLER, 6a698e2ec38604c6
+smartadserver.com, 5451, RESELLER, 060d053dcf45cbf3
+triplelift.com, 14932, RESELLER, 6c33edb13117fd86
 vdo.ai, 20082, DIRECT
 video.unrulymedia.com, 612539011, RESELLER
 yieldmo.com, 3377199372461613093, RESELLER
