@@ -2902,6 +2902,8 @@ bluexad.ai, 2127313477130260480, RESELLER
 openx.com, 562688693, RESELLER, 6a698e2ec38604c6
 smartadserver.com, 5451, RESELLER, 060d053dcf45cbf3
 triplelift.com, 14932, RESELLER, 6c33edb13117fd86
+ergadx.com, 5110, DIRECT
+triplelift.com, 13686, DIRECT, 6c33edb13117fd86
 vdo.ai, 20082, DIRECT
 video.unrulymedia.com, 612539011, RESELLER
 yieldmo.com, 3377199372461613093, RESELLER
