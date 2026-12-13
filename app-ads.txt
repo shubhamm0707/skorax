@@ -1,6 +1,6 @@
 OWNERDOMAIN=skorax.com
 
-#Admob, Meta, Pangle, Applovin, Unity, Mintegral, Liftoff, Moloco, Yandex, Tapmind GAM, Gadsme, Cross#
+#Admob, Meta, Pangle, Applovin, Unity, Mintegral, Liftoff, Moloco, InMobi, Yandex, Tapmind GAM, Gadsme, Cross#
 
 #Skorax
 skorax.com, 1, DIRECT
