@@ -2693,6 +2693,21 @@ smartadserver.com, 5451, RESELLER, 060d053dcf45cbf3
 triplelift.com, 14932, RESELLER, 6c33edb13117fd86
 ergadx.com, 5110, DIRECT
 triplelift.com, 13686, DIRECT, 6c33edb13117fd86
+adagio.io, 1290, RESELLER
+e-planning.net, e2f4d6333b4c3df8, RESELLER, c1ba615865ed87b2
+improvedigital.com, 3072, RESELLER
+league-m.de, 106, RESELLER
+lijit.com, 546496, RESELLER, fafdf38b16bf6b2b
+loopme.com, 14171, RESELLER, 6c8d5f95897a5a3b
+outbrain.com, 00c3f2f972dd2225bfaa95a9838a0aed64, RESELLER
+pubmatic.com, 166389, RESELLER, 5d62403b186f2ace
+pubmatic.com, 166981, RESELLER, 5d62403b186f2ace
+sharethrough.com, 6064, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 6064, RESELLER, 060d053dcf45cbf3
+tredio.io, 357a6fdf7642bf815a88822c447d9dc437178, RESELLER
+triplelift.com, 11436, RESELLER, 6c33edb13117fd86
+triplelift.com, 14713, RESELLER, 6c33edb13117fd86
+zetaglobal.net, 937, RESELLER
 vdo.ai, 20082, DIRECT
 video.unrulymedia.com, 612539011, RESELLER
 yieldmo.com, 3377199372461613093, RESELLER
