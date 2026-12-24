@@ -2707,6 +2707,11 @@ smartadserver.com, 6064, RESELLER, 060d053dcf45cbf3
 tredio.io, 357a6fdf7642bf815a88822c447d9dc437178, RESELLER
 triplelift.com, 11436, RESELLER, 6c33edb13117fd86
 triplelift.com, 14713, RESELLER, 6c33edb13117fd86
+lijit.com, 383910, RESELLER, fafdf38b16bf6b2b
+sharethrough.com, 3160, RESELLER, d53b998a7bd4ecd2
+smartadserver.com, 3160, RESELLER, 060d053dcf45cbf3
+sonobi.com, 2f68c85a41, RESELLER, d1a215d9eb5aee9e
+vdo.ai, 5995, RESELLER
 zetaglobal.net, 937, RESELLER
 vdo.ai, 20082, DIRECT
 video.unrulymedia.com, 612539011, RESELLER
